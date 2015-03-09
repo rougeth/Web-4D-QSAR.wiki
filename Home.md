@@ -1,4 +1,4 @@
-Welcome to the Web-4D-QSAR wiki!
+Welcome to the Web 4D-QSAR wiki!
 
 The Web 4D-QSAR was built and tested using Ubuntu 14.04 LTS but it should run without problems in any Linux distribution that supports the following softwares:
 
